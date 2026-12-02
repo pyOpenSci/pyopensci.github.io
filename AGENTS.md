@@ -4,8 +4,8 @@ This is the Hugo site for [pyopensci.org](https://www.pyopensci.org). It uses th
 in-repo at `themes/clean-hugo/`. Source lives at the repo root
 (`content/`, `data/`, `static/`, `hugo.toml`).
 
-Keep answers short. Do not run `hugo`, `hugo server`, or any other site build or
-preview — tell the user which command to run.
+Keep answers short. Do not run `hugo`, `hugo server`, `npm run start`, `npm run build`,
+or any other site build or preview — tell the user which command to run.
 
 ## Agent rules
 
@@ -118,13 +118,13 @@ updating that post; add a section when a new theme feature ships.
 ## Local commands (user runs these)
 
 ```bash
-nvm use            # Node 24
-npm ci             # once / when package-lock changes
-hugo server --disableFastRender
-hugo --gc --minify # production build → public/
+nvm use          # Node 24
+npm ci           # once / when package-lock changes
+npm run start    # hugo server --disableFastRender
+npm run build    # hugo --gc --minify → public/
 ```
 
-`--disableFastRender` is required when editing layouts or CSS.
+`npm run start` passes `--disableFastRender`, which is required when editing layouts or CSS.
 
 Do not commit `public/`, `resources/`, or `.hugo_build.lock`.
 
@@ -159,7 +159,7 @@ Prefer linking to these rather than duplicating their content.
    before editing.
 2. Check `_variables.scss` and `hugo.toml` colors before adding styles.
 3. Note which pages a shared partial or shortcode affects.
-4. Ask the user to preview with `hugo server --disableFastRender`.
+4. Ask the user to preview with `npm run start`.
 5. Keep commits scoped; only commit when asked.
 
 ## Related docs
