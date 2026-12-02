@@ -53,7 +53,7 @@ pyOpenSci worked on two things:
 
 **The most valuable moments were unplanned.** At one point, a group of us sat on the floor and talked through the challenges and opportunities we each see with AI in open source and science. What an opportunity! Hearing from fellow community leaders and organically coming together to identify sustainable pathways forward is exactly how magic happens.
 
-One takeaway was that ***why people contribute to open source is changing***. In peer review programs like pyOpenSci and JOSS, we are both seeing contributors motivated by professional experience and recognition. Sometimes that means less motivation to stick around and support a specific Python project over time. This theme of contribution retention and investment in our projects and ecosystem was similar to themes brought up in our [EuroPython maintainer focus group](/blog/when-the-human-disappears-europython.html).
+One takeaway was that ***why people contribute to open source is changing***. At pyOpenSci, we've noticed more people volunteering to review packages, motivated by professional experience and recognition rather than the desire to contribute to a specific scientific Python project. The [Journal of Open Source Software (JOSS)](https://joss.theoj.org/) has identified this pattern too. Sometimes that means less motivation to stick around and support a specific Python project over time. This theme of contribution retention and investment in our projects and ecosystem was similar to themes brought up in our [EuroPython maintainer focus group](/blog/when-the-human-disappears-europython.html).
 
 A special highlight for Leah was hacking on local models with Chase Million, CEO of Million Concepts and a pyOpenSci Advisory Council member. Chase deployed a model to Amazon Web Services and she set one up on her own. Even with all their experience, they were both trying something new, and learning side by side reinforced the tremendous value of pyOpenSci's mission.
 
@@ -63,8 +63,12 @@ Beyond the value of working side by side, this endeavor was especially important
 
 ## What's next
 
-While snake_case 2026 was the first of its kind for pyOpenSci, we are already dreaming about collaborating with Posit and Marimo for a 2027 event.
+snake_case 2026 was the first of its kind for pyOpenSci, and we are already dreaming about collaborating with Posit and Marimo on a 2027 event.
 
 In the meantime, we need your voice. These conversations are part of our [Sloan-funded research on how AI tools are changing scientific open source](/blog/ai-tools-research-sloan-funding.html). Whether you maintain a project, contribute to one, or use open source in your research, your experience helps us understand what is working and what is straining the community.
 
-**[Take our survey](SURVEY LINK)** and help us build a more open and accessible future for scientific open source.
+{{< admonition type="info" title="Take our survey" >}}
+**[Take our survey](https://pyopensci.limesurvey.net/aitools-2027-survey)** and help us build a more open and accessible future for scientific open source.
+{{< /admonition >}}
+
+Until then, thank you to everyone who made Austin special. We can't wait to do it again in 2027.
