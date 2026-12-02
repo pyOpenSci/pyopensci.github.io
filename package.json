@@ -6,7 +6,7 @@
     "node": ">=24"
   },
   "scripts": {
-    "start": "hugo server --disableFastRender",
+    "serve": "hugo server --disableFastRender",
     "build": "hugo --gc --minify"
   },
   "devDependencies": {
