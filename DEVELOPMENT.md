@@ -9,7 +9,7 @@ From the repository root:
 
 ```bash
 npm ci
-hugo server --disableFastRender
+npm run start
 ```
 
 Hugo Extended is required (SCSS + PostCSS). The first run needs `npm ci` so
@@ -118,7 +118,7 @@ Do not move site images into the theme unless they are truly theme-only.
 ## Local workflow for CSS changes
 
 1. Edit SCSS under `themes/clean-hugo/assets/css/`.
-2. Save — `hugo server --disableFastRender` rebuilds automatically.
+2. Save — `npm run start` rebuilds automatically.
 3. If PostCSS errors mention `npx` or `postcss-cli`, run `npm ci` at repo root.
 4. Commit **SCSS changes only** — not `public/` or `resources/`.
 
