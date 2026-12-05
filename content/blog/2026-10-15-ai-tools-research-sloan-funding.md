@@ -40,7 +40,7 @@ possible.
 Over the past six months, pyOpenSci has led this conversation in many
 different spaces. We lead an AI tool adoption session at [UN Open Source
 Week](/blog/un-open-source-week-2026-ai-community.html), hosted a open space and
-a AI Tool conversation at the Maintainers SUmmit at PyCon US 2026](/blog/pycon-us-2026-generative-ai-open-source.html), we held a birds of a feather sessions at SciPy 2026, and lead a strategic focus group sessions at
+a AI Tool conversation at the [Maintainers Summit at PyCon US 2026](/blog/pycon-us-2026-generative-ai-open-source.html), we held a birds of a feather sessions at SciPy 2026, and lead a strategic focus group sessions at
 EuroPython. This combined with the day-to-day conversations in our peer review process where we see how these tools land on people who are still learning to build software and on people who are reviewing the code.
 
 Three things stood out in these sessions:
