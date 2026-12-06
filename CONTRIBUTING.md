@@ -22,8 +22,7 @@ required and recommended front matter fields, based on the archetype
 at `themes/clean-hugo/archetypes/blog.md`. Fill in `title`, `url`,
 `excerpt`, and `blog_topic`, then write the post body in Markdown.
 
-Preview locally with `hugo server --disableFastRender` before opening
-a pull request.
+Preview locally with `npm run start` before opening a pull request.
 
 ## Updating blog posts
 
@@ -60,7 +59,7 @@ If you want to contribute pages, blog posts, theme layouts, SCSS, or shortcodes,
 start here:
 
 1. Read [README.md](./README.md) for prerequisites and local setup (`npm ci`,
-   `hugo server --disableFastRender`).
+   `npm run start`).
 2. Read [DEVELOPMENT.md](./DEVELOPMENT.md) for CSS architecture and the Hugo
    asset pipeline.
 
@@ -191,8 +190,8 @@ guide), separate from splash landing pages, `single` prose pages, and blog posts
 4. Write body content as normal Markdown. Headings `h2`–`h4` appear in the
    inline TOC on the active page (populated by `docs-nav.js`).
 
-5. Preview locally: `hugo server --disableFastRender` and open
-   `/documentation/` (or the path matching your section slug).
+5. Preview locally: `npm run start` and open `/documentation/` (or the path
+   matching your section slug).
 
 The sidebar partial looks up `Site.GetPage "/documentation"` — if you use a
 different section slug, update `docs-sidebar.html` to match.

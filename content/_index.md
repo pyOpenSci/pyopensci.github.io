@@ -71,13 +71,13 @@ current_project:
   eyebrow: Current project
   title: "AI tools are reshaping scientific open source. We're studying how — and building what comes next."
   excerpt: |
-    In 2026, we're studying how AI tools are reshaping scientific open source — and building community-validated guidance for using them intentionally and responsibly. Over the next six months, we're collecting data from across the community to shape a shared path forward — so no maintainer has to figure this out alone.
+    We're studying how AI tools are reshaping scientific open source — and building community-validated guidance for using them intentionally and responsibly. Help us by taking a 8-12 minute survey where ou can share your experiences using AI tools in your open source work and your research. Help us shape a shared path forward — so no researcher, contributor or maintainer has to figure how to use AI Tools intentionally alone.
   quote: |
     Gen AI reminds us that the centerpiece of open source is building community around a specific problem. AI may add functionality — but it cannot replace the context and judgment of a diverse and engaged community."
-  cite: Eliot Robson, pyOpenSci Peer Review Lead
-  cta_prompt: Interested in contributing to this research?
-  button_label: Sign Up to Get involved
-  button_url: "https://forms.gle/yTNXwQWQC4dLvErB7"
+  cite: Eliot Robson, pyOpenSci Emeritus Peer Review Lead
+  cta_prompt:
+  button_label: Help us! Take our survey now.
+  button_url: "https://pyopensci.limesurvey.net/aitools-2027-survey"
   button_style:  green
 upcoming_events:
   title: Where you can find us

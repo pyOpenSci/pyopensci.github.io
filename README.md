@@ -42,10 +42,10 @@ root (`content/`, `data/`, `themes/clean-hugo/`).
 3. Start the Hugo development server:
 
    ```bash
-   hugo server --disableFastRender
+   npm run start
    ```
 
-   Use `--disableFastRender` while editing layouts or CSS so changes rebuild in real time as you work on the site locally.
+   This runs `hugo server --disableFastRender` so layout and CSS edits rebuild as you work.
 
 4. Open [http://localhost:1313/](http://localhost:1313/) in your browser.
 
@@ -56,7 +56,7 @@ build as Netlify (see `.github/workflows/build-site.yml`).
 
 ```bash
 npm ci
-hugo --gc --minify
+npm run build
 ```
 
 Output is written to `public/`. Do not commit `public/`, `resources/`, or

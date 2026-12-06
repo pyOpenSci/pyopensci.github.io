@@ -31,6 +31,20 @@
       <div class="home-current-project__content">
         <p class="home-current-project__eyebrow">{{ $eyebrow }}</p>
         {{ partial "heading.html" (dict "level" 2 "id" "home-current-project-title" "class" "home-current-project__title" "text" $p.title) }}
+        {{ if or $p.cta_prompt $btnHref }}
+          <div class="home-current-project__cta-block">
+            {{ with $p.cta_prompt }}
+              <p class="home-current-project__cta-prompt">{{ . }}</p>
+            {{ end }}
+            {{ if $btnHref }}
+              <p class="home-current-project__cta-actions">
+                <a class="{{ $btnClass }}" href="{{ $btnHref }}">
+                  {{ $btnLabel }} <span aria-hidden="true">&rarr;</span>
+                </a>
+              </p>
+            {{ end }}
+          </div>
+        {{ end }}
         {{ with $p.excerpt }}
           <div class="home-current-project__excerpt">{{ . | markdownify }}</div>
         {{ end }}
@@ -46,19 +60,5 @@
         </div>
       {{ end }}
     </div>
-    {{ if or $p.cta_prompt $btnHref }}
-      <div class="home-current-project__footer">
-        {{ with $p.cta_prompt }}
-          <p class="home-current-project__cta-prompt">{{ . }}</p>
-        {{ end }}
-        {{ if $btnHref }}
-          <p class="home-current-project__cta-actions">
-            <a class="{{ $btnClass }}" href="{{ $btnHref }}">
-              {{ $btnLabel }} <span aria-hidden="true">&rarr;</span>
-            </a>
-          </p>
-        {{ end }}
-      </div>
-    {{ end }}
   </div>
 </section>
