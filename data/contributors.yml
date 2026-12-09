@@ -1039,6 +1039,7 @@
     - reviewer
   packages_eic:
     - dfcosmic
+    - dsigma
     - earthaccess
     - purgedcv
     - weitsicht
@@ -9449,6 +9450,7 @@
     - astropy
     - blockingpy
     - c4dynamics
+    - dsigma
     - mocpy
     - piva
     - purgedcv
@@ -11071,12 +11073,12 @@
 - name: Aditya P T
   github_username: adityapt
   github_image_id: 13266121
-  title:
+  title: Editor
   sort:
   bio: Principal Data Scientist
   organization: Zillow
   date_added: '2025-12-31'
-  editorial_board: false
+  editorial_board: true
   emeritus_editor: false
   advisory: false
   emeritus_advisory: false
@@ -11089,6 +11091,7 @@
   contributor_type:
     - peer-review
     - reviewer
+    - editor
   packages_eic:
   packages_editor:
   packages_submitted:
@@ -12942,19 +12945,119 @@
   packages_reviewed:
   location: Christchurch (NZ)
   email:
-- github_username: Saibernard
+- name: Saibernard Yogendran
+  github_username: Saibernard
   github_image_id: 112599512
-  name: Saibernard Yogendran
   title: Editor
+  sort:
+  bio:
+  organization:
+  date_added:
   editorial_board: true
   emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
   contributor_type:
     - editor
-- github_username: Saibernard
-  github_image_id: 112599512
-  name: Saibernard Yogendran
-  title: Editor
-  editorial_board: true
+    - peer-review
+    - reviewer
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+    - dsigma
+  location:
+  email:
+- name: Ben Levine
+  github_username: bclevine
+  github_image_id: 60677145
+  title:
+  sort:
+  bio: Astrophysics PhD Candidate at Stony Brook University!
+  organization: Stony Brook University
+  date_added: '2026-12-07'
+  editorial_board: false
   emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://bclevine.github.io
+  board: false
   contributor_type:
-    - editor
+    - peer-review
+    - reviewer
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+    - dsigma
+  location:
+  email:
+- name: Johannes U. Lange
+  github_username: johannesulf
+  github_image_id: 4167911
+  title:
+  sort:
+  bio: I’m an Astrophysicist working on Galaxies, Gravity and Cosmology.
+  organization: American University
+  date_added: '2026-12-07'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://johannesulf.github.io/
+  board: false
+  contributor_type:
+    - maintainer
+    - peer-review
+    - submitting-author
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+    - dsigma
+  packages_reviewed:
+  location: Washington, DC
+  email: jlange@american.edu
+- name: Song Huang
+  github_username: dr-guangtou
+  github_image_id: 7539807
+  title:
+  sort:
+  bio: I am an associate professor of astrophysics at Tsinghua University in
+      China and the Project Scientist for the 6.5m MUST Project. Love
+      galaxies!
+  organization: Tsinghua University
+  date_added: '2026-12-07'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter: dr_guangtou
+  mastodon:
+  orcidid:
+  partners:
+  website: https://dr-guangtou.github.io/
+  board: false
+  contributor_type:
+    - maintainer
+    - peer-review
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+    - dsigma
+  packages_reviewed:
+  location: Beijing, China
+  email:
