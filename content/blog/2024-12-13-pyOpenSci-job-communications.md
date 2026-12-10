@@ -43,7 +43,7 @@ pyOpenSci is a fiscally sponsored project of Community Initiatives.
 
 * **Social Media Management:** Create and schedule posts on platforms including Mastodon, LinkedIn, BlueSky, and YouTube. Ensure our content is engaging, consistent, and aligns with pyOpenSci’s mission.
     * LinkedIn is currently our most active platform. As such, you will spend time writing our[ LinkedIn newsletters](https://www.pyopensci.org/handbook/community/social.html#social-accounts) and developing graphic and text content for posts that keep the community up-to-date and engaged with our efforts.
-    * pyOpenSci currently uses [Buffer](https://www.buffer.com) to manage scheduled posts and associated analytics.
+    * pyOpenSci currently uses [Buffer](https://buffer.com/) to manage scheduled posts and associated analytics.
 * **Content Creation:** Write and edit newsletters, [blog posts,](https://www.pyopensci.org/blog/) and other materials to update our community on pyOpenSci’s programs, new resources, and events.
     * Create supporting graphics to enhance engagement.
     * Contribute to and review online lessons being developed by pyOpenSci

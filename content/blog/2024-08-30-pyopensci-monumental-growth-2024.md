@@ -110,7 +110,7 @@ As we developed our [peer review guide](https://www.pyopensci.org/software-peer-
 
 #### Helping scientists navigate a complex and difficult-to-understand Python packaging ecosystem
 
-The packaging ecosystem has evolved rapidly. Numerous tools and approaches are available to create Python packages. Further, recent changes to ecosystem standards have led to an explosion of packaging tools like [Hatch](https://hatch.pypa.io/latest/), [Flit](https://flit.pypa.io/en/stable/), [PDM](https://pdm.fming.dev/latest/), and [Poetry](https://python-poetry.org/); other tools like Pixi and Rye are also on the horizon. Scientists often feel overwhelmed by the sheer number of options and have begged for clear guidance for years.
+The packaging ecosystem has evolved rapidly. Numerous tools and approaches are available to create Python packages. Further, recent changes to ecosystem standards have led to an explosion of packaging tools like [Hatch](https://hatch.pypa.io/latest/), [Flit](https://flit.pypa.io/en/stable/), [PDM](https://pdm-project.org/latest/), and [Poetry](https://python-poetry.org/); other tools like Pixi and Rye are also on the horizon. Scientists often feel overwhelmed by the sheer number of options and have begged for clear guidance for years.
 
 {{< admonition type="info" >}}
 <h3 class="no-toc"> QUESTION: "How could pyOpenSci help you with your science, code, and software?"</h3>
@@ -221,7 +221,7 @@ The success of our packaging guide has been remarkable, thanks to the tremendous
 
 [View toot on mastodon](https://circumstances.run/@hipsterelectron/112557545629456885)
 
-At our last PyCon sprint, a then-new contributor, [Felipe Moreno](https://www.github.com/flpm), set up translation infrastructure for our guide. The translation infrastructure uses a Sphinx extension that allows contributors to translate as much or as little of the guide as they wish. This process supports
+At our last PyCon sprint, a then-new contributor, [Felipe Moreno](https://github.com/flpm), set up translation infrastructure for our guide. The translation infrastructure uses a Sphinx extension that allows contributors to translate as much or as little of the guide as they wish. This process supports
 small iterative pull requests that any contributor with little time can make.
 
 ```markdown

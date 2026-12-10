@@ -19,7 +19,7 @@ pyOpenSci has officially partnered with the [AstroPy Project](https://www.astrop
 
 [sunPy](https://sunpy.org/), a Python package that provides fundamental tools for accessing, loading, and interacting with solar physics data in Python, has successfully gone through the pyOpenSci open peer review process, which is the first step in our budding partnership with the heliophysics community!
 
-You can read more about sunPy and pyOpenSci in [this lovely blog post](https://sunpy.org/posts/2024/2024-01-24-pyopensci.html) from Nabil Friej.
+You can read more about sunPy and pyOpenSci in [this lovely blog post](https://sunpy.org/posts/2024/2024-01-24-pyopensci/) from Nabil Friej.
 
 ## <i class="fa-regular fa-face-smile"></i> Say hi to sciform
 
@@ -49,4 +49,4 @@ Registration is still live for [PyConDE & PyData Berlin](https://2024.pycon.de/)
 The event is scheduled for April 22nd--24th, _**with Inessa Pawson delivering the keynote address,**_ titled, "The Art and Science of Tending Open Source Orchards".
 
 ## <i class="fa-regular fa-paper-plane"></i> Get the pyOpenSci monthly newsletter delivered directly to your inbox!
-In addition to catching our newsletter on Fosstodon, LinkedIn, and the pyOpenSci website, you can also [sign up to have the newsletter delivered to your inbox every month](https://eepurl.com/iM7SOM)!
+In addition to catching our newsletter on Fosstodon and the pyOpenSci website, you can also [subscribe to our newsletter on LinkedIn](https://www.linkedin.com/newsletters/7179551305344933888/)!

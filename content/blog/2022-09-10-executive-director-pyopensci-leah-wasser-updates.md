@@ -15,7 +15,7 @@ url: "/blog/new-executive-director-leah-wasser.html"
 ## pyOpenSci is now an independent community organization
 
 I am thrilled to announce that pyOpenSci is now a fiscally sponsored project of
-[Community Initiatives](https://communityin.org/our-projects/support-a-project/)! This means that pyOpenSci now serves the community of
+[Community Initiatives](https://communityinitiatives.org/projects/)! This means that pyOpenSci now serves the community of
 scientific Python users and open source software maintainers. pyOpenSci is not
 affiliated with any specific organization. I (Leah) will now be devoting ALL of my
 (work :grin: ) time to the pyOpenSci project full time as the official Executive Director.
@@ -32,7 +32,7 @@ working with two incredible editors that have been crucial in supporting peer
 review: [David Nicholson](https://nicholdav.info/) and [Ivan Ogasawara](https://xmnlab.github.io/).
 In the upcoming months we will recruit more editors to support our open source software review process.
 Finally, I am also continuing to coordinate with and learn from the
-well-established and successful [rOpenSci](https://www.ropensci.org).
+well-established and successful [rOpenSci](https://ropensci.org/).
 rOpenSci has a strong precedent for open, community-driven peer review. Our
 community has a lot to learn from rOpenSci. I am grateful for their
 continued support.
@@ -100,7 +100,7 @@ There are a few ways to get involved with us now.
 
 If you want to stay in touch with me, feel free to follow me on
 ([twitter: @leahawasser](https://www.twitter.com/leahawasser)). Or connect with
-me on [GitHub](https://www.github.com/lwasser).
+me on [GitHub](https://github.com/lwasser).
 
 ## pyOpenSci was built with support from numerous community members
 I would be remiss if I didn't take a moment to thank the huge suite of community

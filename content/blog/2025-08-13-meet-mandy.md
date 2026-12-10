@@ -29,7 +29,7 @@ Mandy brings more than 15 years of experience in marketing, content strategy, po
 
 At pyOpenSci, Mandy is leading our blog, social media, newsletter, and contributor communications. If you’ve noticed a friendlier voice on LinkedIn or seen our blog posts getting more structured and community-centered, that’s Mandy at work.
 
-In addition to her work with pyOpenSci, Mandy runs a freelance business supporting mission-driven startups, open source projects, and solo founders. Her services span everything from content strategy and social media to podcast production and branding. She’s worked with projects like [Leapter](https://www.leapter.com/), [WPConcierge](https://wpconcierge.com/), and the [Dead Code Podcast](https://deadcode.website), and she’s always up for a good brainstorm about making tech more human and accessible.
+In addition to her work with pyOpenSci, Mandy runs a freelance business supporting mission-driven startups, open source projects, and solo founders. Her services span everything from content strategy and social media to podcast production and branding. She’s worked with projects like [Leapter](https://www.leapter.com/), [WPConcierge](https://wpconcierge.com/), and the [Dead Code Podcast](https://shows.acast.com/dead-code), and she’s always up for a good brainstorm about making tech more human and accessible.
 
 Her role supports one of the most essential parts of pyOpenSci’s mission: **making scientific open source more accessible, more visible, and more sustainable**. Through thoughtful content and community engagement, Mandy is helping us break down both technical and social pain points, one story, post, or conversation at a time.
 
