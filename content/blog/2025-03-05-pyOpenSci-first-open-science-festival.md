@@ -180,7 +180,7 @@ We’re excited to continue improving our events to maximize engagement and acce
 
 ## <i class="fa-solid fa-rocket"></i> What's next for pyOpenSci
 
-Most of the resources used to teach are published on our [pyOpenSci lessons website](https://www.pyopensci.org/lessons). We’re actively working on updates to incorporate additional content still housed in Google Docs, ensuring it’s accessible to all.
+Most of the resources used to teach are published on our [pyOpenSci lessons website](https://www.pyopensci.org/lessons/). We’re actively working on updates to incorporate additional content still housed in Google Docs, ensuring it’s accessible to all.
 
 Looking ahead, we’re excited to run more events like this to support pyOpenSci’s broader mission of supporting the open source software scientists need to make their work open. We are planning to:
 

@@ -83,7 +83,7 @@ I'd be remiss if I didn't mention that there are several projects out there that
 are deeply evaluating open source package health metrics.
 
 Several people including: Nic Weber, Karthik Ram and Matthew Turk mentioned the
-value and thought put into the [Chaoss project](https://chaoss.community/).
+value and thought put into the [Chaoss project](https://www.chaoss.community/).
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Is this something that the <a href="https://twitter.com/CHAOSSproj?ref_src=twsrc%5Etfw">@CHAOSSproj</a> work could be specialized and applied to scientific software?</p>&mdash; Matthew Turk (@powersoffour) <a href="https://twitter.com/powersoffour/status/1577755607540580354?ref_src=twsrc%5Etfw">October 5, 2022</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
@@ -110,11 +110,11 @@ Below are some of the metrics that you can easily access via Snyk's website.
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">This might be helpful. This website collects various metrics. And here is the example for numpy. <a href="https://t.co/YNsRoMgks4">https://t.co/YNsRoMgks4</a></p>&mdash; Kevin Wang (@KevinWangStats) <a href="https://twitter.com/KevinWangStats/status/1577999823911161856?ref_src=twsrc%5Etfw">October 6, 2022</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-#### [Pandera python package metrics on Snyk](https://snyk.io/advisor/python/pandera)
+#### [Pandera python package metrics on Snyk](https://security.snyk.io/package/pip/pandera)
 
 {{< figure src="images/pyopensci-packages/snyk-pandera-python-package-metrics.png" alt="Image showing the metrics from the Snyk website for the `pandera` package in our ecosystem." caption="Here you can see what a Snyk report looks like for pandera, a package accepted into our ecosystem a few years ago. Pandera gets a very healthy report because it's heavily used among other metrics." >}}
 
-#### Now let's look at [pyGMT package statistics on Snyk](https://snyk.io/advisor/python/pygmt)
+#### Now let's look at [pyGMT package statistics on Snyk](https://security.snyk.io/package/pip/pygmt)
 
 {{< figure src="images/pyopensci-packages/snyk-pygmt-python-package-metrics.png" alt="Image showing the metrics from the snyk website for the pyGMT package in our ecosystem." caption="In comparison to pandera, pyGMT gets a lower, but still good, health score. I suspect this is due to lower community adoption and use. pyGMT is a much newer package. We'd argue however that pyGMT has a very healthy level of maintenance and even healthier package structure." >}}
 
@@ -175,7 +175,7 @@ repository that support its use. I know that no bucket is perfectly isolated
 from the others but i'm taking a stab at this here.
 
 {{< admonition type="info" >}}
-<i class="fas fa-info-circle"></i> The code for many open source software packages can be found on [GitHub](https://www.github.com). GitHub is a free-to-use website that runs `git` which is a version control system. Version control allows developers to track historical changes to code and files. As a platform built on top of git, GitHub allows developers to communicate openly, review new code changes and update content in a structured way.
+<i class="fas fa-info-circle"></i> The code for many open source software packages can be found on [GitHub](https://github.com). GitHub is a free-to-use website that runs `git` which is a version control system. Version control allows developers to track historical changes to code and files. As a platform built on top of git, GitHub allows developers to communicate openly, review new code changes and update content in a structured way.
 {{< /admonition >}}
 
 ### What does GitHub (and Ivan) think about health checks for Python open source software?
@@ -188,7 +188,7 @@ Ivan was quick to point out some basic metrics offered by GitHub which follow th
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Maybe not totally related, but github has a section called community standards that could be used as reference, for example: <a href="https://t.co/wmu1bDdcQR">https://t.co/wmu1bDdcQR</a></p>&mdash; XMN (@xmnlab) <a href="https://twitter.com/xmnlab/status/1578745372880429057?ref_src=twsrc%5Etfw">October 8, 2022</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-Actually it's totally related, Ivan! Let's have a look look at the [pyOpenSci contributing-guide GitHub repository](https://www.github.com/pyopensci/software-peer-review/community) to see how we are
+Actually it's totally related, Ivan! Let's have a look look at the [pyOpenSci contributing-guide GitHub repository](https://github.com/pyopensci/software-peer-review/community) to see how we are
 doing as an organization.
 
 Note that we are missing some important components:

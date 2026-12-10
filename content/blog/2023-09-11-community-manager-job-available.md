@@ -44,7 +44,7 @@ Core to our mission is increasing participation
 of groups that have historically underrepresented / excluded from the open
 source and open science community. We do this through mentorship, training and
 strategic partnerships with existing organizations
-such as [MetaDocencia](https://www.metadocencia.org/), [Open Science Labs](https://opensciencelabs.org/) and other
+such as [MetaDocencia](https://metadocencia.org/), [Open Science Labs](https://opensciencelabs.org/) and other
 organizations.
 
 pyOpenSci is a community-owned organization, fiscally sponsored by Community
@@ -105,7 +105,7 @@ All work that you do should exemplify our community [Code of Conduct](https://ww
 ### External Communications
 
 - Cultivate strategic relationships with new and existing partner organizations Current partners include [JOSS](https://joss.theoj.org/),
-  [rOpenSci](https://ropensci.org/), [Pangeo](https://pangeo.io/), [The Carpentries](https://carpentries.org/), [MetaDocencia](https://www.metadocencia.org/) and [2i2c](https://2i2c.org/), [astropy](https://www.astropy.org)
+  [rOpenSci](https://ropensci.org/), [Pangeo](https://pangeo.io/), [The Carpentries](https://carpentries.org/), [MetaDocencia](https://metadocencia.org/) and [2i2c](https://2i2c.org/), [astropy](https://www.astropy.org)
 - Travel to meetings to represent pyOpenSci and build awareness of pyOpenSci's mission and programs.
 
 ### Content Creation

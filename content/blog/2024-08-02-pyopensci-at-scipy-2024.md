@@ -27,7 +27,7 @@ a talk and a 1.5 day sprint.
 ## pyOpenSci's fourth year attending SciPy - my experience
 
 This year was my fourth time attending the annual SciPy meeting—a meeting
-organized by [NumFocus](https://www.numfocus.org) that celebrates the scientific
+organized by [NumFocus](https://numfocus.org/) that celebrates the scientific
 Python ecosystem. My first experience was in 2019, where we held the very first
 pyOpenSci Birds of a Feather (BoF) session.
 
@@ -161,7 +161,7 @@ After a really tricky internet situation at PyCon this past May, I truly
 appreciated the smooth setup of the room.
 
 A special shout-out to pyOpenSci community members
-[Jeremiah](https://www.github.com/ucodery) and
+[Jeremiah](https://github.com/ucodery) and
 [Isabel Zimmerman](https://github.com/isabelizimm), who were committed to
 helping all the learners have a successful experience. Their support and
 expertise were invaluable.

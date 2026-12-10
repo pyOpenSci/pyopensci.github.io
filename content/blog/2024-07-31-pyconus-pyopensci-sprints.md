@@ -178,7 +178,7 @@ More on that next...
 
 ### The power of project-based learning
 
-[Project-based learning](https://www.wpi.edu/project-based-learning/why-pbl) is
+[Project-based learning](https://www.wpi.edu/news/explainers/project-based-learning) is
 founded on the idea that meaningful, applied projects are the best way to teach
 a topic. This works especially well in the data science space and has been found
 to be particularly effective with underrepresented groups. In fact, I implemented

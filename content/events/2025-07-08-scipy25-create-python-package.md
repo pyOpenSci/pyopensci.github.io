@@ -35,8 +35,8 @@ We encourage you to use GitHub Codespaces! If you prefer to install things local
 
 Before the workshop, please create and log into the following accounts:
 
-1. [Create a free GitHub account](https://www.github.com) if you don’t already have one.
-2. [Create a free account on Test PyPI](https://test.pypi.org/account/register) — we’ll use this to practice publishing packages.
+1. [Create a free GitHub account](https://github.com) if you don’t already have one.
+2. [Create a free account on Test PyPI](https://test.pypi.org/account/register/) — we’ll use this to practice publishing packages.
 
 
 > <i class="fa-solid fa-lock"></i> **Important:** To follow along when we publish to Test PyPI, you must enable **two-factor authentication (2FA)** on your Test PyPI account. We strongly recommend doing this **before** the workshop!
@@ -119,7 +119,7 @@ You can customize Codespaces with `.devcontainer` files to match your
 development setup. The Codespace for this workshop opens in Visual Studio
 Code by default, but you can configure it to use any IDE you prefer.
 
-Learn more in the [GitHub Codespaces docs](https://docs.github.com/en/codespaces/overview).
+Learn more in the [GitHub Codespaces docs](https://docs.github.com/en/codespaces/about-codespaces/what-are-codespaces).
 
 Codespaces are free for up to 60 hours/month on GitHub’s free plan. Be sure
 to shut yours down after the workshop to conserve your allocated time.

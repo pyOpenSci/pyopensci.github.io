@@ -30,7 +30,7 @@ Led by Tetsuo Koyama, Alexander Kaszynski, Bill Little, and pyOpenSci peer revie
 * We see this tutorial catering to anyone who wants to visualize data in any domain, and this ranges from basic Python users to advanced power users.
 
 ### [From RAGS to riches: Build an AI document inquiry web-app](https://cfp.scipy.org/2024/talk/W3ZJWG/)
-Pavithra Eswaramoorthy, a Developer Advocate at [Quansight](https://quansight.com/), is teaming up with Dharhas Pothina and Andrew Huang to cover how to use RAG to build document-inquiry chat systems using different commercial and locally running LLMs. The topics we’ll cover include:
+Pavithra Eswaramoorthy, a Developer Advocate at [Quansight](https://www.quansight.com/), is teaming up with Dharhas Pothina and Andrew Huang to cover how to use RAG to build document-inquiry chat systems using different commercial and locally running LLMs. The topics we’ll cover include:
 * **Introduction to RAG**, how it works and interacts with LLMs, and Ragna - a framework for RAG orchestration
 * **Creating and optimizing a basic chat function** that uses popular LLMs (like GPT) answers questions about your documents, using a Python API in Jupyter Notebooks
 * **Running a local LLM on GPUs** on the provided platform, and comparing its performance to commercial LLMs
@@ -53,7 +53,7 @@ Creating code that can be shared and reused is the gold-standard of open science
 
 ### [Data of an Unusual Size (2024 edition): A practical guide to analysis and interactive visualization of massive datasets](https://cfp.scipy.org/2024/talk/UKLNLQ/)
 
-Pavithra Eswaramoorthy and Dharhas Pothina, both from [Quansight](https://quansight.com/), will help you learn the fundamentals of analyzing massive datasets with real-world examples on actual powerful machines on a public cloud provided by the presenters – starting from how the data is stored and read, to how it is processed and visualized.
+Pavithra Eswaramoorthy and Dharhas Pothina, both from [Quansight](https://www.quansight.com/), will help you learn the fundamentals of analyzing massive datasets with real-world examples on actual powerful machines on a public cloud provided by the presenters – starting from how the data is stored and read, to how it is processed and visualized.
 
 ## <i class="fa-regular fa-comments"></i> Talks
 
@@ -79,4 +79,4 @@ We’ll also be holding a pyOpenSci sprint at SciPy 2024! Be sure to follow us o
 ## <i class="fa-solid fa-link"></i> Connect with pyOpenSci
 
 Stay up-to-date with all things pyOpenSci by following us on [LinkedIn](https://linkedin.com/company/pyopensci
-) and [Fosstodon](https://fosstodon.org/@pyOpenSci). If you’re interested in our weekly newsletter where we share news, blog posts, and monthly updates, [subscribe on LinkedIn](https://www.bit.ly/pyOSNewsletter).
+) and [Fosstodon](https://fosstodon.org/@pyOpenSci). If you’re interested in our weekly newsletter where we share news, blog posts, and monthly updates, [subscribe on LinkedIn](https://www.linkedin.com/newsletters/7179551305344933888/).

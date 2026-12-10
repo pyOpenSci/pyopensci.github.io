@@ -23,7 +23,7 @@ pyOpenSci's Executive Director and Founder, Leah Wasser will give a keynote talk
 * **When:** 16:40–17:25, Thursday 16 July 2026
 * **Room:** S1
 
-[View in the schedule](https://ep2026.europython.eu/session/how-to-run-160-km-building-resilience-when-things-feel-hard)
+[View in the schedule](https://ep2026.europython.eu/session/how-to-run-160-km-building-resilience-when-things-feel-hard/)
 
 What does running 160km (100 miles) have to do with open source? Everything.
 Both demand that you show up consistently, put in the work, and keep moving
