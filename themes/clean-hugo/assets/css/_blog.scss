@@ -403,6 +403,105 @@ $blog-toc-gap: 2rem;
     margin-top: 2.5rem;
   }
 
+  /* blog-list shortcode: wider than the standard container */
+  &--wide .container {
+    max-width: $container-impact-wide;
+  }
+
+  /* blog-list shortcode: featured post + stacked text-only cards */
+  &__featured {
+    margin: $spacing-lg 0 0;
+
+    @media (min-width: $breakpoint-lg) {
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    }
+
+    /* Muted purple outline; the default .card border is too bright here */
+    .card--blog {
+      border-color: color-mix(
+        in srgb,
+        var(--color-brand-outline) 60%,
+        var(--color-section-dark-bg)
+      );
+    }
+
+    .card--blog__link {
+      flex: 1 1 auto;
+    }
+
+    /* Keep post titles smaller than the section heading */
+    .card--blog--featured .card--blog__content h3 {
+      font-size: 1.75rem;
+    }
+
+    /* Shorter featured card: wide, short image and tighter text */
+    .card--blog--featured {
+      @media (min-width: $breakpoint-lg) {
+        grid-column: auto;
+
+        .card--blog__image,
+        .card--blog__image-placeholder {
+          aspect-ratio: 21 / 9;
+        }
+
+        .card--blog__content {
+          gap: $spacing-xs;
+
+          .card--blog__badge {
+            margin-bottom: 0;
+          }
+
+          .card--blog__excerpt {
+            font-size: 1.125rem;
+            line-height: 1.5;
+          }
+        }
+      }
+    }
+
+    .card--blog__image img {
+      border-radius: 0;
+    }
+
+    /* Stacked cards share the height of the featured card */
+    .blog-grid__sidebar .card--blog {
+      flex: 1 1 auto;
+    }
+
+    /* Stacked cards are dark (same colors as .listing-card--on-dark);
+       the featured card stays white */
+    .card--blog--sidebar {
+      background-color: var(--color-section-dark-bg);
+
+      .card--blog__link {
+        background-color: var(--color-section-dark-bg);
+
+        &:hover h3 {
+          color: var(--color-action-light);
+        }
+      }
+
+      .card--blog__content {
+        h3 {
+          color: var(--color-text-on-dark);
+        }
+
+        time,
+        .card--blog__excerpt {
+          color: var(--color-border);
+        }
+
+        .card--blog__badge {
+          color: var(--color-link-on-dark);
+          background-color:
+            color-mix(in srgb, var(--color-link-on-dark) 10%, transparent);
+          border: 1px solid
+            color-mix(in srgb, var(--color-link-on-dark) 20%, transparent);
+        }
+      }
+    }
+  }
+
   /* Cards still use listing-card--on-dark; match section band until card tokens land */
   .listing-card--on-dark {
     background-color: var(--color-section-dark-bg);

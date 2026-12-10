@@ -1,47 +1,51 @@
 {{/*
   Blog List Shortcode
 
+  Newest post as a featured card with its image; the rest as text-only
+  cards stacked to the right (same layout as the blog listing page).
+
   Usage: {{< blog-list title="Recent Thoughts" limit=3 >}}
 
   Parameters:
   - title: Title for the blog section (default: "Recent Thoughts")
-  - limit: Number of posts to display (default: 3)
+  - limit: Total number of posts, including the featured one (default: 3)
 */}}
-<section class="blog-highlight">
+<section class="blog-highlight blog-highlight--wide">
   <div class="container">
     <div class="intro">
-      {{ partial "heading.html" (dict "level" 2 "text" (.Get "title" | default "Recent Thoughts")) }}
+      {{ partial "heading.html" (dict
+        "level" 2
+        "text" (.Get "title" | default "Recent Thoughts")
+      ) }}
     </div>
 
-    <div class="highlight-grid">
-      {{ $limit := .Get "limit" | default 3 | int }}
-      {{ $posts := sort (where .Site.RegularPages "Type" "blog") "Date" "desc" }}
-      {{ range first $limit $posts }}
-        {{ $topic := partial "blog-topic.html" . }}
-        <article class="listing-card listing-card--on-dark listing-card--density-default">
-          <div class="meta">
-            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
-            {{ with $topic.label }}
-              <span class="category">{{ . }}</span>
-            {{ end }}
-          </div>
+    {{ $limit := .Get "limit" | default 3 | int }}
+    {{ $posts := where .Site.RegularPages "Type" "blog" }}
+    {{ $posts = first $limit (sort $posts "Date" "desc") }}
+    {{ if gt (len $posts) 0 }}
+    <div class="blog-grid__featured blog-highlight__featured">
+      {{ partial "blog-card.html" (dict
+        "." (index $posts 0)
+        "modifier" "card--blog--featured"
+        "showExcerpt" true
+        "headingLevel" 3
+      ) }}
 
-          <div class="content">
-            <h3>
-              <a href="{{ .Permalink }}">{{ .Title }}</a>
-            </h3>
-
-            <p class="excerpt">
-              {{ partial "blog-excerpt.html" (dict "." . "length" 200) }}
-            </p>
-
-            <a href="{{ .Permalink }}" class="read-more">
-              Read more <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-        </article>
+      {{ if gt (len $posts) 1 }}
+      <div class="blog-grid__sidebar">
+        {{ range after 1 $posts }}
+          {{ partial "blog-card.html" (dict
+            "." .
+            "modifier" "card--blog--sidebar"
+            "showExcerpt" true
+            "hideImage" true
+            "headingLevel" 3
+          ) }}
+        {{ end }}
+      </div>
       {{ end }}
     </div>
+    {{ end }}
 
     <p class="blog-highlight__actions">
       <a class="btn btn--green" href="{{ "/blog/" | relURL }}">

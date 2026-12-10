@@ -105,7 +105,7 @@ buildFuture = true
     # Light bands (Partners, Learn, Volunteer). Dark text on it.
     sectionLightBg = '#E1DFED'
     # Dark bands (blog Keep reading, How it works). textOnDark on it.
-    sectionDarkBg = '#19112D'
+    sectionDarkBg = '#231637'
     # heroBg is unset. The banner uses brand unless a site sets heroBg.
 
     # Action: teal for filters, focus rings, and links. Separate from brand.
