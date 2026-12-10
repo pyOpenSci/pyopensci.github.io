@@ -15,10 +15,11 @@ image:
   src: images/headers/pyopensci-floral.png
   alt: Decorative pyOpenSci header with purple botanical artwork and a small Python label
 highlight_image:
-  src: images/blog/2026/videocall-relational-infrastructure-highlight.webp
-  alt: Cartoon illustration of six diverse people on video call screens, connected to each other by wires against a green and blue background
-  credit: Illustration by Alexandra Koch, CC0 Public Domain
+  src: images/blog/2026/stephen-kylen-carter-felipe-pyopensci-community.webp
+  alt: Four pyOpenSci community members smiling around a table with laptops, coffee cups and pyOpenSci stickers at a busy community event
 ---
+
+{{< figure src="images/blog/2026/stephen-kylen-carter-felipe-pyopensci-community.png" alt="Four pyOpenSci community members smiling around a table with laptops, coffee cups and pyOpenSci stickers at a busy community event" >}}
 
 ## Intro
 
