@@ -1,0 +1,29 @@
+name: Add all-contributors
+
+# Finds contributors missing from .all-contributorsrc and comments
+# "@all-contributors please add ..." on their issue or PR. The all-contributors
+# bot then opens a PR to add them. No PAT is needed.
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  all-contributors:
+    if: github.repository_owner == 'pyopensci'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    steps:
+      - name: Request missing contributors
+        uses: JoshuaKGoldberg/all-contributors-auto-action@c578423db9b2c14d3cee9c72f6c2aed31c128030 # v0.7.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          # Only look at recent activity so we don't ping people on old issues and PRs
+          since: 7d
