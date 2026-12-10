@@ -5,6 +5,10 @@
   - "." (context): The blog post page object (passed as "." in dict)
   - "modifier" (string): card--blog--featured | card--blog--sidebar | card--blog--grid
   - "showExcerpt" (bool): Whether to show excerpt
+  - "hideImage" (bool): Text-only card, no image or placeholder
+    (featured/sidebar only; default: false)
+  - "headingLevel" (int): 2 or 3. Use 3 under a section h2
+    (featured/sidebar only; default: 2)
 */}}
 {{ $post := index . "." }}
 {{ $modifier := .modifier | default "" }}
@@ -13,6 +17,8 @@
 {{ $excerptLength := $post.Site.Params.blog.excerpt_length | default 200 }}
 {{ $isGrid := eq $modifier "card--blog--grid" }}
 {{ $colorIndex := .colorIndex | default 0 }}
+{{ $hideImage := .hideImage | default false }}
+{{ $headingLevel := .headingLevel | default 2 }}
 
 <article class="card card--blog {{ $modifier }} blog-filter-item" data-category="{{ $topic.slug }}">
   <a href="{{ $post.Permalink }}" class="card--blog__link">
@@ -51,6 +57,7 @@
       {{ end }}
     </div>
     {{ else }}
+    {{ if not $hideImage }}
     {{ $img := partial "blog-listing-image.html" $post }}
     {{ if $img.exists }}
     <figure class="card--blog__image">
@@ -59,11 +66,16 @@
     {{ else }}
     <div class="card--blog__image-placeholder card--blog__media-fallback--{{ $colorIndex }}"></div>
     {{ end }}
+    {{ end }}
     <div class="card--blog__content">
       {{ if $topic.label }}
         <span class="card--blog__badge">{{ $topic.label | upper }}</span>
       {{ end }}
+      {{ if eq $headingLevel 3 }}
+      <h3>{{ $post.Title }}</h3>
+      {{ else }}
       <h2>{{ $post.Title }}</h2>
+      {{ end }}
       <time datetime="{{ $post.Date.Format "2006-01-02" }}">{{ $post.Date.Format "Jan 2, 2006" }}</time>
       {{ if $post.Params.show_author }}
         {{ $who := partial "blog-name-list.html" (dict

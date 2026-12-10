@@ -12,18 +12,6 @@ hero:
       url: "https://www.pyopensci.org/python-package-guide/tutorials/create-python-package.html"
     - label: "Volunteer"
       url: "/volunteer/"
-training_feature:
-  eyebrow: "Training"
-  badge: "New cohort coming fall 2026"
-  title: "Ship It: Python Packaging in the Era of AI"
-  excerpt: |
-    A 10-day online course for researchers, academics, and RSEs — from working
-    code to a published package.
-  button_label: "Learn more"
-  button_url: "/events/shipit-python-package-gen-ai-april-2026.html"
-  image:
-    src: "images/landing-pages/scipy-sprint-2026.png"
-    alt: "Python packaging guide graphic with a laptop and hands over keyboard."
 cards:
   - title: "We run software peer review"
     image:
@@ -90,34 +78,33 @@ upcoming_events:
 
 {{< home-programs-full >}}
 
-{{< training-feature >}}
-
 {{< upcoming-events >}}
+
+{{< blog-list title="Recent blog posts & updates" limit="3" >}}
 
 ## Broadening participation in scientific open source
 
 {{< feature-row layout="left"
-    image="/images/people/pyopensci-sprint-pycon-2023.png"
-    alt="Three people working at two computers during a PyCon USA sprint in 2023." >}}
+    image="/images/people/pyopensci-community-collaborating-laptops.png"
+    alt="Two community members talk through work on a laptop together at a busy event. One points at the screen while the other leans in to look." >}}
 
 ### You don't need to be an expert to get involved
 
-Are you new to software peer review but you want to get involved? We've got you!
-We offer support and mentorship to new reviewers completing their first review.
+New to software peer review? We've got you! We'll pair you with a mentor who
+can support you through your first review.
 
-Reviewers do not need to be Python packaging experts. We welcome reviewers who
-focus on software accessibility and usability.
+You don't need to know everything about Python packaging to be a great
+reviewer. If you use Python in your research, you can help by trying out a
+package and telling us whether it's easy to install, understand, and use.
 
-Are you new to peer review? We offer a
-[mentorship program](https://www.pyopensci.org/software-peer-review/how-to/reviewer-guide.html#a-guide-for-new-reviewers)
-for anyone interested in participating in peer review but who might like a bit
-of support.
+[Learn how our mentorship program works](https://www.pyopensci.org/software-peer-review/how-to/reviewer-guide.html#a-guide-for-new-reviewers)
+or [see all the ways you can volunteer](/volunteer/).
 {{< /feature-row >}}
 
 ## New pyOpenSci contributors
 
 {{< recent-contributors limit="5" >}}
 
-{{< blog-list title="Recent blog posts & updates" limit="3" >}}
+
 
 {{< recent-packages limit="3" >}}
