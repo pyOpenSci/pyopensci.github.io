@@ -12,23 +12,9 @@ akritaag:
   emeritus_peer_review_lead: false
   emeritus_eic: false
   emeritus_triage: false
-coatless:
-  peer_review_lead: false
-  eic: false
-  triage: false
-  emeritus_peer_review_lead: false
-  emeritus_eic: false
-  emeritus_triage: false
 crhea93:
   peer_review_lead: false
   eic: true
-  triage: false
-  emeritus_peer_review_lead: false
-  emeritus_eic: false
-  emeritus_triage: false
-ctb:
-  peer_review_lead: false
-  eic: false
   triage: false
   emeritus_peer_review_lead: false
   emeritus_eic: false

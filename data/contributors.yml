@@ -3075,13 +3075,13 @@
 - name: C. Titus Brown
   github_username: ctb
   github_image_id: 51016
-  title: Editor
+  title:
   sort: 2
   bio: Prof at UC Davis. Blogs at http://ivory.idyll.org/blog/ and tweets at
       https://twitter.com/ctitusbrown.
   organization: University of California, Davis
   date_added: '2023-04-18'
-  editorial_board: true
+  editorial_board: false
   emeritus_editor: false
   advisory: false
   emeritus_advisory: false
@@ -10194,13 +10194,13 @@
 - name: James J Balamuta
   github_username: coatless
   github_image_id: 833642
-  title: Editor
+  title:
   sort:
   bio: 'omnipresent explorer of the unknown, fashionably caffeinated informatics
       phd, amorous cavalier. design, build, analyze. #rstats #python @tmsalab'
   organization:
   date_added: '2025-08-07'
-  editorial_board: true
+  editorial_board: false
   emeritus_editor: false
   advisory: false
   emeritus_advisory: false
