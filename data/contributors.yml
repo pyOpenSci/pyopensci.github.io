@@ -642,7 +642,7 @@
   mastodon:
   orcidid: 0000-0003-2843-6044
   partners:
-  website: https://orcid.org/0000-0003-2843-6044
+  website:
   board: false
   contributor_type:
     - community
@@ -3075,13 +3075,13 @@
 - name: C. Titus Brown
   github_username: ctb
   github_image_id: 51016
-  title: Editor
+  title:
   sort: 2
   bio: Prof at UC Davis. Blogs at http://ivory.idyll.org/blog/ and tweets at
       https://twitter.com/ctitusbrown.
   organization: University of California, Davis
   date_added: '2023-04-18'
-  editorial_board: true
+  editorial_board: false
   emeritus_editor: false
   advisory: false
   emeritus_advisory: false
@@ -3799,7 +3799,7 @@
   mastodon:
   orcidid:
   partners:
-  website: https://orcid.org/0000-0001-6628-8033
+  website:
   board: false
   contributor_type:
     - guidebook-contrib
@@ -5084,7 +5084,7 @@
   mastodon:
   orcidid:
   partners:
-  website: https://orcid.org/0000-0002-8999-9003
+  website:
   board: false
   contributor_type:
     - maintainer
@@ -5437,7 +5437,7 @@
   mastodon:
   orcidid:
   partners:
-  website: https://orcid.org/0000-0001-6127-795X
+  website:
   board: false
   contributor_type:
     - maintainer
@@ -9438,11 +9438,13 @@
     - web-contrib
   packages_eic:
     - c4dynamics
+    - clinops
     - lsapy
     - milespy
     - nsevdx
     - phasecurvefit
     - pyhctsa
+    - pysad
     - solar-wavelength-calibration
     - tanml
     - tsgap
@@ -10194,13 +10196,13 @@
 - name: James J Balamuta
   github_username: coatless
   github_image_id: 833642
-  title: Editor
+  title:
   sort:
   bio: 'omnipresent explorer of the unknown, fashionably caffeinated informatics
       phd, amorous cavalier. design, build, analyze. #rstats #python @tmsalab'
   organization:
   date_added: '2025-08-07'
-  editorial_board: true
+  editorial_board: false
   emeritus_editor: false
   advisory: false
   emeritus_advisory: false
@@ -10860,6 +10862,7 @@
     - reviewer
   packages_eic:
   packages_editor:
+    - clinops
   packages_submitted:
   packages_reviewed:
     - blockingpy
@@ -11089,9 +11092,9 @@
   website:
   board: false
   contributor_type:
+    - editor
     - peer-review
     - reviewer
-    - editor
   packages_eic:
   packages_editor:
   packages_submitted:
@@ -11946,6 +11949,7 @@
     - peer-review
   packages_eic:
   packages_editor:
+    - pysad
     - tsgap
   packages_submitted:
   packages_reviewed:
@@ -12744,6 +12748,7 @@
   packages_editor:
   packages_submitted:
   packages_reviewed:
+    - clinops
     - tsgap
   location: Los Angeles, California, United States
   email:
@@ -13060,4 +13065,146 @@
     - dsigma
   packages_reviewed:
   location: Beijing, China
+  email:
+- name: Andrei Shcherbinin
+  github_username: Arcry
+  github_image_id: 25818182
+  title:
+  sort:
+  bio:
+  organization:
+  date_added: '2026-12-21'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - peer-review
+    - reviewer
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+    - pysad
+  location:
+  email:
+- name: Jack L
+  github_username: j45856021-dev
+  github_image_id: 259477747
+  title:
+  sort:
+  bio: Physical AI, Post-Training RL , Inference, GPU Infra.
+  organization:
+  date_added: '2026-12-21'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - peer-review
+    - reviewer
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+    - pysad
+  location: Bellevue, WA, United States
+  email:
+- name: Selim Firat Yilmaz
+  github_username: selimfirat
+  github_image_id: 13938178
+  title:
+  sort:
+  bio: AI Researcher
+  organization: American Express
+  date_added: '2026-12-21'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://selimfirat.github.io
+  board: false
+  contributor_type:
+    - maintainer
+    - peer-review
+    - submitting-author
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+    - pysad
+  packages_reviewed:
+  location: London, UK
+  email: yilmazselimfirat@gmail.com
+- name: Jonathan Simantzik
+  github_username: simanjo
+  github_image_id: 82642377
+  title:
+  sort:
+  bio:
+  organization: Hochschule Furtwangen
+  date_added: '2026-12-21'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - peer-review
+    - reviewer
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+    - clinops
+  location: Villingen-Schwenningen
+  email:
+- name: Chaitanya Krishna Kasaraneni
+  github_username: chaitanyakasaraneni
+  github_image_id: 24287691
+  title:
+  sort:
+  bio:
+  organization: Egen
+  date_added: '2026-12-21'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://ckasaraneni.com/
+  board: false
+  contributor_type:
+    - maintainer
+    - peer-review
+    - submitting-author
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+    - clinops
+  packages_reviewed:
+  location: Chicago, IL
   email:

@@ -1,3 +1,105 @@
+- package_name: PySAD
+  package_description: Streaming anomaly detection in Python
+  submitting_author:
+      name: Selim F. Yilmaz
+      github_username: selimfirat
+  all_current_maintainers:
+    - name: Selim Firat Yilmaz
+      github_username: selimfirat
+  repository_link: https://github.com/selimfirat/pysad
+  repository_host: github
+  version_submitted: v0.7.0
+  categories:
+  editor:
+      name: Veerendra Kumar Sunkavalli
+      github_username: dosvk
+  eic:
+      name: Carter Lee Rhea
+      github_username: crhea93
+  reviewers:
+    - name: Andrei Shcherbinin
+      github_username: Arcry
+    - name: Jack L
+      github_username: j45856021-dev
+  archive: https://zenodo.org/doi/10.5281/zenodo.24853302
+  version_accepted: v0.9.0
+  date_accepted: '2026-12-07'
+  created_at: 2026-10-28 20:57:27+00:00
+  updated_at: 2026-12-13 17:49:03+00:00
+  closed_at: 2026-12-13 17:49:03+00:00
+  issue_link: https://github.com/pyOpenSci/software-submission/issues/372
+  joss:
+  partners:
+  gh_meta:
+      name: pysad
+      description: 'Streaming anomaly detection in Python: 50+ online multivariate
+          and univariate detectors (LODA, RRCF, Half-Space Trees, xStream, DAMP,
+          SAND) with calibrated alerts, drift handling, and prequential evaluation.'
+      created_at: '2020-06-05'
+      stargazers_count: 328
+      watchers_count: 328
+      open_issues_count: 1
+      forks_count: 137
+      documentation: https://pysad.readthedocs.io/en/stable/
+      contrib_count: 99
+      last_commit: '2026-12-21'
+  labels:
+    - 6/pyOS-approved
+  active: true
+- package_name: clinops
+  package_description: 'Python toolkit for clinical ML data pipelines: patient-safe
+      splitting, physiological outlier clipping, unit normalization, ICD harmonization,
+      and time-series feature engineering for MIMIC-IV, MIMIC-III, eICU-CRD, and
+      FHIR R4 data.'
+  submitting_author:
+      name: Chaitanya Kasaraneni
+      github_username: chaitanyakasaraneni
+  all_current_maintainers:
+    - name: Chaitanya Krishna Kasaraneni
+      github_username: chaitanyakasaraneni
+  repository_link: https://github.com/chaitanyakasaraneni/clinops
+  repository_host: github
+  version_submitted: v0.5.0
+  categories:
+    - data-retrieval
+    - data-extraction
+    - data-processing-munging
+    - data-validation-testing
+  editor:
+      name: Akrita Agarwal
+      github_username: akritaag
+  eic:
+      name: Carter Lee Rhea
+      github_username: crhea93
+  reviewers:
+    - name: Jonathan Simantzik
+      github_username: simanjo
+    - name: Alexander Panasenko
+      github_username: alex09x
+  archive: https://zenodo.org/doi/10.5281/zenodo.24992748
+  version_accepted: v0.7.1
+  date_accepted: '2026-12-08'
+  created_at: 2026-10-06 03:19:23+00:00
+  updated_at: 2026-12-16 19:08:51+00:00
+  closed_at:
+  issue_link: https://github.com/pyOpenSci/software-submission/issues/362
+  joss:
+  partners:
+  gh_meta:
+      name: clinops
+      description: Clinical ML Pipeline Toolkit — bridging raw clinical data
+          and production-ready ML pipelines
+      created_at: '2026-02-22'
+      stargazers_count: 2
+      watchers_count: 2
+      open_issues_count: 1
+      forks_count: 3
+      documentation: https://clinops.readthedocs.io/
+      contrib_count: 2
+      last_commit: '2026-12-09'
+  labels:
+    - 6/pyOS-approved
+  active: true
 - package_name: TSGap
   package_description: A Python library for composable time-series missingness
       simulation for imputation benchmarking.
@@ -20,7 +122,7 @@
       name: Carter Lee Rhea
       github_username: crhea93
   reviewers:
-    - name: Aditya P T
+    - name: Aditya Puttaparthi Tirumala
       github_username: adityapt
     - name: Alexander Panasenko
       github_username: alex09x
@@ -44,7 +146,7 @@
       stargazers_count: 8
       watchers_count: 8
       open_issues_count: 0
-      forks_count: 2
+      forks_count: 3
       documentation:
       contrib_count: 2
       last_commit: '2026-11-29'
@@ -91,13 +193,13 @@
       description: 'scikit-learn-compatible time-series cross-validation: purging,
           embargo, combinatorial purged CV, and deflated Sharpe ratios'
       created_at: '2026-05-15'
-      stargazers_count: 63
-      watchers_count: 63
+      stargazers_count: 70
+      watchers_count: 70
       open_issues_count: 2
-      forks_count: 12
+      forks_count: 14
       documentation: https://eslazarev.github.io/purged-cross-validation/
       contrib_count: 6
-      last_commit: '2026-12-05'
+      last_commit: '2026-12-20'
   labels:
     - 6/pyOS-approved
   active: true
@@ -147,7 +249,7 @@
       forks_count: 14
       documentation: https://dsigma.readthedocs.io
       contrib_count: 4
-      last_commit: '2026-12-07'
+      last_commit: '2026-12-21'
   labels:
     - 6/pyOS-approved
     - astropy
@@ -216,13 +318,13 @@
       name: earthaccess
       description: Python Library for NASA Earthdata APIs
       created_at: '2021-08-25'
-      stargazers_count: 658
-      watchers_count: 658
-      open_issues_count: 167
-      forks_count: 162
+      stargazers_count: 660
+      watchers_count: 660
+      open_issues_count: 160
+      forks_count: 164
       documentation: https://earthaccess.readthedocs.io/
-      contrib_count: 54
-      last_commit: '2026-11-24'
+      contrib_count: 58
+      last_commit: '2026-12-18'
   labels:
     - 6/pyOS-approved
     - 7/under-joss-review
@@ -308,8 +410,8 @@
   version_accepted: v0.3.3
   date_accepted: '2026-10-15'
   created_at: 2026-02-20 15:32:56+00:00
-  updated_at: 2026-10-15 14:50:37+00:00
-  closed_at:
+  updated_at: 2026-12-16 15:21:41+00:00
+  closed_at: 2026-12-16 15:21:41+00:00
   issue_link: https://github.com/pyOpenSci/software-submission/issues/285
   joss:
   partners:
@@ -318,13 +420,13 @@
       name: phasecurvefit
       description: Construct Paths through Phase-Space Points
       created_at: '2026-01-14'
-      stargazers_count: 6
-      watchers_count: 6
-      open_issues_count: 8
+      stargazers_count: 7
+      watchers_count: 7
+      open_issues_count: 6
       forks_count: 3
       documentation: https://galacticdynamics.github.io/phasecurvefit/
       contrib_count: 4
-      last_commit: '2026-12-07'
+      last_commit: '2026-12-20'
   labels:
     - 6/pyOS-approved
     - joss-submission-pending
@@ -361,8 +463,8 @@
   version_accepted: (pending)
   date_accepted: '2026-10-19'
   created_at: 2026-02-18 00:23:51+00:00
-  updated_at: 2026-10-21 11:28:08+00:00
-  closed_at:
+  updated_at: 2026-12-16 15:25:40+00:00
+  closed_at: 2026-12-16 15:23:18+00:00
   issue_link: https://github.com/pyOpenSci/software-submission/issues/284
   joss:
   partners:
@@ -378,7 +480,7 @@
       forks_count: 1
       documentation: https://weitsicht.readthedocs.io/en/latest/
       contrib_count: 3
-      last_commit: '2026-11-11'
+      last_commit: '2026-12-19'
   labels:
     - 6/pyOS-approved
     - joss-submission-pending
@@ -468,13 +570,13 @@
       description: The most comprehensive time-series feature extraction
           package in Python.
       created_at: '2026-10-14'
-      stargazers_count: 43
-      watchers_count: 43
-      open_issues_count: 0
-      forks_count: 9
+      stargazers_count: 49
+      watchers_count: 49
+      open_issues_count: 1
+      forks_count: 10
       documentation: https://dynamicsandneuralsystems.github.io/pyhctsa/
       contrib_count: 3
-      last_commit: '2026-12-03'
+      last_commit: '2026-12-11'
   labels:
     - 6/pyOS-approved
     - 8/joss-review-complete
@@ -504,7 +606,7 @@
   reviewers:
     - name: Eric Chen
       github_username: echen1214
-    - name:
+    - name: Anabel Tan
       github_username: anabeltan
   archive: https://pypi.org/project/tanml/
   version_accepted: v0.2.2
@@ -554,9 +656,9 @@
       name: Carter Lee Rhea
       github_username: crhea93
   reviewers:
-    - name: Akrita
+    - name: Akrita Agarwal
       github_username: akritaag
-    - name: Aditya P T
+    - name: Aditya Puttaparthi Tirumala
       github_username: adityapt
   archive:
   version_accepted: v0.2.3
@@ -605,7 +707,7 @@
   reviewers:
     - name: Tetsuo Koyama
       github_username: tkoyama010
-    - name: Akrita
+    - name: Akrita Agarwal
       github_username: akritaag
   archive: https://zenodo.org/doi/10.5281/zenodo.24067201
   version_accepted: v0.5.0
@@ -623,11 +725,11 @@
       created_at: '2024-10-02'
       stargazers_count: 2
       watchers_count: 2
-      open_issues_count: 10
+      open_issues_count: 8
       forks_count: 4
       documentation: https://lsapy.readthedocs.io
       contrib_count: 4
-      last_commit: '2026-11-29'
+      last_commit: '2026-12-19'
   labels:
     - 6/pyOS-approved
   active: true
@@ -673,7 +775,7 @@
       created_at: '2025-06-24'
       stargazers_count: 13
       watchers_count: 13
-      open_issues_count: 10
+      open_issues_count: 11
       forks_count: 6
       documentation: https://lintquarto.github.io/lintquarto/
       contrib_count: 7
@@ -759,7 +861,7 @@
       name: Lauren Yee
       github_username: yeelauren
   reviewers:
-    - name: Aditya P T
+    - name: Aditya Puttaparthi Tirumala
       github_username: adityapt
     - name:
       github_username: egbdfx
@@ -777,13 +879,13 @@
       name: astropy
       description: Astronomy and astrophysics core library
       created_at: '2011-07-21'
-      stargazers_count: 5445
-      watchers_count: 5445
-      open_issues_count: 1379
-      forks_count: 2276
+      stargazers_count: 5473
+      watchers_count: 5473
+      open_issues_count: 1377
+      forks_count: 2328
       documentation: https://www.astropy.org
       contrib_count: 446
-      last_commit: '2026-12-06'
+      last_commit: '2026-12-18'
   labels:
     - 6/pyOS-approved
     - astropy
@@ -931,11 +1033,11 @@
       created_at: '2022-05-03'
       stargazers_count: 9
       watchers_count: 9
-      open_issues_count: 4
-      forks_count: 6
+      open_issues_count: 7
+      forks_count: 7
       documentation: https://swiftgalaxy.readthedocs.io/en/stable/index.html
       contrib_count: 4
-      last_commit: '2026-10-23'
+      last_commit: '2026-12-15'
   labels:
     - 6/pyOS-approved
     - 9/joss-approved
@@ -990,8 +1092,8 @@
       description: Python library to easily create and manipulate MOCs
           (Multi-Order Coverage maps)
       created_at: '2014-04-04'
-      stargazers_count: 78
-      watchers_count: 78
+      stargazers_count: 79
+      watchers_count: 79
       open_issues_count: 7
       forks_count: 40
       documentation: https://cds-astro.github.io/mocpy/
@@ -1044,11 +1146,11 @@
       created_at: '2019-10-19'
       stargazers_count: 34
       watchers_count: 34
-      open_issues_count: 9
+      open_issues_count: 2
       forks_count: 17
       documentation: https://pyautogalaxy.readthedocs.io/
       contrib_count: 18
-      last_commit: '2026-12-04'
+      last_commit: '2026-12-20'
   labels:
     - 6/pyOS-approved
     - astropy
@@ -1077,7 +1179,7 @@
     - name: Lauren Yee
       github_username: yeelauren
   reviewers:
-    - name: Aditya P T
+    - name: Aditya Puttaparthi Tirumala
       github_username: adityapt
     - name: Henry Cuzco
       github_username: hfactor13
@@ -1178,7 +1280,7 @@
       name: James J Balamuta
       github_username: coatless
   reviewers:
-    - name: Akrita
+    - name: Akrita Agarwal
       github_username: akritaag
     - name: Eliot Robson
       github_username: eliotwrobson
@@ -1334,13 +1436,13 @@
       description: A simple and efficient Python implementation of Mapper
           algorithm for Topological Data Analysis
       created_at: '2022-10-03'
-      stargazers_count: 187
-      watchers_count: 187
+      stargazers_count: 188
+      watchers_count: 188
       open_issues_count: 10
       forks_count: 24
       documentation: https://tda-mapper.readthedocs.io/en/main/
       contrib_count: 1
-      last_commit: '2026-05-22'
+      last_commit: '2026-12-11'
   labels:
     - 6/pyOS-approved
   active: true
@@ -1393,7 +1495,7 @@
       forks_count: 4
       documentation: https://galfitools.readthedocs.io/en/latest/
       contrib_count: 3
-      last_commit: '2026-11-29'
+      last_commit: '2026-12-15'
   labels:
     - 6/pyOS-approved
     - 9/joss-approved
@@ -1537,13 +1639,13 @@
       description: Open finite element infrastructure for nonlinear
           computational mechanics.
       created_at: '2021-04-22'
-      stargazers_count: 193
-      watchers_count: 193
-      open_issues_count: 6
-      forks_count: 27
+      stargazers_count: 195
+      watchers_count: 195
+      open_issues_count: 8
+      forks_count: 29
       documentation: https://felupe.readthedocs.io/en/stable
       contrib_count: 15
-      last_commit: '2026-12-05'
+      last_commit: '2026-12-18'
   labels:
     - 6/pyOS-approved
     - 9/joss-approved
@@ -1643,13 +1745,13 @@
       name: thztools
       description: Tools for terahertz time-domain spectroscopy (THz-TDS)
       created_at: '2022-11-22'
-      stargazers_count: 33
-      watchers_count: 33
+      stargazers_count: 32
+      watchers_count: 32
       open_issues_count: 4
       forks_count: 17
       documentation: https://dodge-research-group.github.io/thztools/
       contrib_count: 16
-      last_commit: '2026-12-01'
+      last_commit: '2026-12-14'
   labels:
     - 6/pyOS-approved
     - 9/joss-approved
@@ -1698,13 +1800,13 @@
       description: Georeferenced Rasters and Statistics of Nightlights from
           NASA Black Marble
       created_at: '2023-10-26'
-      stargazers_count: 68
-      watchers_count: 68
-      open_issues_count: 10
+      stargazers_count: 71
+      watchers_count: 71
+      open_issues_count: 9
       forks_count: 21
       documentation: https://worldbank.github.io/blackmarblepy/
       contrib_count: 8
-      last_commit: '2026-12-07'
+      last_commit: '2026-12-11'
   labels:
     - 6/pyOS-approved
   active: true
@@ -1752,11 +1854,11 @@
       created_at: '2024-01-09'
       stargazers_count: 71
       watchers_count: 71
-      open_issues_count: 111
+      open_issues_count: 118
       forks_count: 32
       documentation: https://www.montepy.org/
       contrib_count: 15
-      last_commit: '2026-12-05'
+      last_commit: '2026-12-21'
   labels:
     - 6/pyOS-approved
     - 9/joss-approved
@@ -1800,13 +1902,13 @@
       name: great-tables
       description: Make awesome display tables using Python
       created_at: '2022-05-06'
-      stargazers_count: 2931
-      watchers_count: 2931
-      open_issues_count: 58
-      forks_count: 162
+      stargazers_count: 2940
+      watchers_count: 2940
+      open_issues_count: 30
+      forks_count: 168
       documentation: https://posit-dev.github.io/great-tables/
-      contrib_count: 61
-      last_commit: '2026-12-07'
+      contrib_count: 68
+      last_commit: '2026-12-21'
   labels:
     - 6/pyOS-approved
   active: true
@@ -1859,11 +1961,11 @@
       created_at: '2015-09-30'
       stargazers_count: 230
       watchers_count: 230
-      open_issues_count: 71
-      forks_count: 200
+      open_issues_count: 56
+      forks_count: 207
       documentation: https://stingray.science/stingray
-      contrib_count: 69
-      last_commit: '2026-12-05'
+      contrib_count: 75
+      last_commit: '2026-12-20'
   labels:
     - 6/pyOS-approved
     - 9/joss-approved
@@ -1954,11 +2056,11 @@
       created_at: '2023-10-17'
       stargazers_count: 1
       watchers_count: 1
-      open_issues_count: 14
+      open_issues_count: 13
       forks_count: 3
       documentation: https://geminidrsoftware.github.io/astrodata/
       contrib_count: 16
-      last_commit: '2026-10-05'
+      last_commit: '2026-12-14'
   labels:
     - 6/pyOS-approved
     - astropy
@@ -2065,11 +2167,11 @@
       created_at: '2021-10-26'
       stargazers_count: 31
       watchers_count: 31
-      open_issues_count: 61
+      open_issues_count: 62
       forks_count: 16
       documentation: https://open-atmos.github.io/PyPartMC/
       contrib_count: 11
-      last_commit: '2026-11-30'
+      last_commit: '2026-12-20'
   labels:
     - 6/pyOS-approved
   active: true
@@ -2169,10 +2271,10 @@
       description: Power system generation scheduling and co-simulation with
           dynamics.
       created_at: '2022-10-05'
-      stargazers_count: 27
-      watchers_count: 27
+      stargazers_count: 28
+      watchers_count: 28
       open_issues_count: 9
-      forks_count: 10
+      forks_count: 11
       documentation: https://ltb.curent.org
       contrib_count: 3
       last_commit: '2026-06-07'
@@ -2218,13 +2320,13 @@
       name: pooltool
       description: A sandbox billiards game that emphasizes realistic physics
       created_at: '2020-04-09'
-      stargazers_count: 441
-      watchers_count: 441
-      open_issues_count: 8
-      forks_count: 96
+      stargazers_count: 445
+      watchers_count: 445
+      open_issues_count: 4
+      forks_count: 98
       documentation: https://pooltool.readthedocs.io
       contrib_count: 17
-      last_commit: '2026-12-06'
+      last_commit: '2026-12-14'
   labels:
     - 6/pyOS-approved
     - 9/joss-approved
@@ -2273,11 +2375,11 @@
       created_at: '2017-10-19'
       stargazers_count: 26
       watchers_count: 26
-      open_issues_count: 12
+      open_issues_count: 9
       forks_count: 8
       documentation: https://martini.readthedocs.io/
       contrib_count: 2
-      last_commit: '2026-12-06'
+      last_commit: '2026-12-17'
   labels:
     - 6/pyOS-approved
     - 9/joss-approved
@@ -2590,13 +2692,13 @@
       description: A Python library for simulating finite automata, pushdown
           automata, and Turing machines
       created_at: '2016-02-16'
-      stargazers_count: 416
-      watchers_count: 416
-      open_issues_count: 12
-      forks_count: 75
+      stargazers_count: 415
+      watchers_count: 415
+      open_issues_count: 14
+      forks_count: 74
       documentation: https://caleb531.github.io/automata/
       contrib_count: 19
-      last_commit: '2026-12-04'
+      last_commit: '2026-12-19'
   labels:
     - 6/pyOS-approved
   active: true
@@ -2642,11 +2744,11 @@
       created_at: '2019-06-18'
       stargazers_count: 96
       watchers_count: 96
-      open_issues_count: 95
+      open_issues_count: 94
       forks_count: 20
       documentation:
-      contrib_count: 20
-      last_commit: '2026-12-04'
+      contrib_count: 21
+      last_commit: '2026-12-18'
   labels:
     - 6/pyOS-approved
     - joss-submission-pending
@@ -2764,13 +2866,13 @@
       name: sunpy
       description: SunPy - Python for Solar Physics
       created_at: '2011-08-06'
-      stargazers_count: 1053
-      watchers_count: 1053
-      open_issues_count: 321
-      forks_count: 710
+      stargazers_count: 1056
+      watchers_count: 1056
+      open_issues_count: 317
+      forks_count: 741
       documentation: https://www.sunpy.org
-      contrib_count: 259
-      last_commit: '2026-11-26'
+      contrib_count: 261
+      last_commit: '2026-12-17'
   labels:
     - 6/pyOS-approved
   active: true
@@ -2815,11 +2917,11 @@
       created_at: '2023-08-17'
       stargazers_count: 34
       watchers_count: 34
-      open_issues_count: 23
-      forks_count: 16
+      open_issues_count: 24
+      forks_count: 17
       documentation: https://ncompare.readthedocs.io
       contrib_count: 7
-      last_commit: '2026-11-02'
+      last_commit: '2026-12-07'
   labels:
     - 6/pyOS-approved
     - 9/joss-approved
@@ -2861,10 +2963,10 @@
       name: rdata
       description: A Python library for R datasets.
       created_at: '2018-07-02'
-      stargazers_count: 60
-      watchers_count: 60
+      stargazers_count: 61
+      watchers_count: 61
       open_issues_count: 3
-      forks_count: 4
+      forks_count: 3
       documentation: https://rdata.readthedocs.io
       contrib_count: 4
       last_commit: '2026-06-11'
@@ -2911,8 +3013,8 @@
       description: A library to create interactive maps of geographical
           datasets
       created_at: '2021-09-27'
-      stargazers_count: 365
-      watchers_count: 365
+      stargazers_count: 366
+      watchers_count: 366
       open_issues_count: 20
       forks_count: 27
       documentation: https://eomaps.readthedocs.io/
@@ -2963,13 +3065,13 @@
       description: Quickly search, compare, and analyze genomic and
           metagenomic data sets.
       created_at: '2016-04-09'
-      stargazers_count: 565
-      watchers_count: 565
-      open_issues_count: 859
-      forks_count: 97
+      stargazers_count: 564
+      watchers_count: 564
+      open_issues_count: 858
+      forks_count: 100
       documentation: https://sourmash.readthedocs.io/en/latest/
-      contrib_count: 45
-      last_commit: '2026-11-23'
+      contrib_count: 47
+      last_commit: '2026-12-21'
   labels:
     - 6/pyOS-approved
     - 9/joss-approved
@@ -3061,8 +3163,8 @@
       name: astartes
       description: Better Data Splits for Machine Learning
       created_at: '2022-04-22'
-      stargazers_count: 104
-      watchers_count: 104
+      stargazers_count: 106
+      watchers_count: 106
       open_issues_count: 6
       forks_count: 7
       documentation: https://jacksonburns.github.io/astartes/
@@ -3124,10 +3226,10 @@
       description: CompleX Group Interactions (XGI) is a Python package for
           higher-order networks.
       created_at: '2021-09-08'
-      stargazers_count: 269
-      watchers_count: 269
-      open_issues_count: 34
-      forks_count: 51
+      stargazers_count: 271
+      watchers_count: 271
+      open_issues_count: 36
+      forks_count: 52
       documentation: https://xgi.readthedocs.io
       contrib_count: 25
       last_commit: '2026-11-13'
@@ -3179,10 +3281,10 @@
       description: A unifying framework for biomedical research knowledge
           graphs
       created_at: '2021-09-10'
-      stargazers_count: 350
-      watchers_count: 350
-      open_issues_count: 180
-      forks_count: 65
+      stargazers_count: 354
+      watchers_count: 354
+      open_issues_count: 181
+      forks_count: 66
       documentation: https://biocypher.org
       contrib_count: 27
       last_commit: '2026-12-02'
@@ -3235,7 +3337,7 @@
       forks_count: 2
       documentation: https://cardsort.readthedocs.io
       contrib_count: 4
-      last_commit: '2026-10-12'
+      last_commit: '2026-12-07'
   labels:
     - 6/pyOS-approved
   active: true
@@ -3486,11 +3588,11 @@
       created_at: '2018-07-27'
       stargazers_count: 412
       watchers_count: 412
-      open_issues_count: 47
-      forks_count: 83
+      open_issues_count: 45
+      forks_count: 85
       documentation: https://xclim.readthedocs.io/en/stable/
-      contrib_count: 48
-      last_commit: '2026-12-06'
+      contrib_count: 49
+      last_commit: '2026-12-18'
   labels:
     - 6/pyOS-approved
     - 9/joss-approved
@@ -3696,11 +3798,11 @@
       created_at: '2017-03-17'
       stargazers_count: 885
       watchers_count: 885
-      open_issues_count: 192
-      forks_count: 265
+      open_issues_count: 195
+      forks_count: 269
       documentation: https://www.pygmt.org
       contrib_count: 63
-      last_commit: '2026-12-07'
+      last_commit: '2026-12-21'
   labels:
     - 6/pyOS-approved
   active: true
@@ -3793,13 +3895,13 @@
       description: A bioinformatics API to interface with public multi-omics
           bio databases for wicked fast data integration.
       created_at: '2018-03-16'
-      stargazers_count: 39
-      watchers_count: 39
-      open_issues_count: 23
+      stargazers_count: 38
+      watchers_count: 38
+      open_issues_count: 22
       forks_count: 11
       documentation: https://openomics.readthedocs.io/en/latest/
       contrib_count: 8
-      last_commit: '2024-07-10'
+      last_commit: '2026-12-11'
   labels:
     - 6/pyOS-approved
     - 9/joss-approved
@@ -3990,13 +4092,13 @@
       description: A set of tools for getting the most from your geochemical
           data.
       created_at: '2018-06-13'
-      stargazers_count: 180
-      watchers_count: 180
+      stargazers_count: 184
+      watchers_count: 184
       open_issues_count: 9
-      forks_count: 52
+      forks_count: 53
       documentation: https://pyrolite.readthedocs.io
-      contrib_count: 15
-      last_commit: '2026-12-04'
+      contrib_count: 16
+      last_commit: '2026-12-14'
   labels:
     - 6/pyOS-approved
     - 9/joss-approved
@@ -4040,8 +4142,8 @@
       description: MovingPandas - a Python library for movement data
           exploration and analysis
       created_at: '2018-12-16'
-      stargazers_count: 1430
-      watchers_count: 1430
+      stargazers_count: 1432
+      watchers_count: 1432
       open_issues_count: 35
       forks_count: 212
       documentation: https://movingpandas.org
@@ -4088,13 +4190,13 @@
       description: A light-weight, flexible, and expressive statistical data
           testing library
       created_at: '2018-11-01'
-      stargazers_count: 4552
-      watchers_count: 4552
-      open_issues_count: 519
-      forks_count: 549
+      stargazers_count: 4570
+      watchers_count: 4570
+      open_issues_count: 563
+      forks_count: 581
       documentation: https://www.union.ai/pandera
-      contrib_count: 254
-      last_commit: '2026-12-06'
+      contrib_count: 271
+      last_commit: '2026-12-19'
   labels:
     - 6/pyOS-approved
   active: true
